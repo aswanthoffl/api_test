@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pytest
+httpx
+pandas
+numpy
+passlib[bcryt]
+python-jose[cryptography]
+pydantic
+jinja2
+python-multipart
