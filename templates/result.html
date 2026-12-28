@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>RESULT</title>
+</head>
+
+<body>
+    
+
+ <table border="1" cellpadding="10" cellspacing="0">
+        <thead>
+            <tr>
+                <th>item id</th>
+                <th>name</th>
+                <th>desc</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for i in table %}
+            <tr>
+                <td>{{ i[0] }}</td>
+                <td>{{ i[1] }}</td>
+                <td>{{ i[2] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+        
+ </table>
+    <!-- <h1>Student Details</h1>
+
+    <h2> "Name :" {{ name }}</h2>
+    <h3> "Age :"{{ age }}</h3>
+     <h3> "Email :"{{ email }}</h3> -->
+</body>
+
+</html>

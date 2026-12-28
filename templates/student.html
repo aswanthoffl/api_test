@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student List</title>
+</head>
+
+<body>
+
+    <h1>Student Details</h1>
+
+
+
+    {% for i in students %}
+    {% if i.age > 25 %}
+        <p> {{i.name }} is eligible for enroling the course </p>
+    {% else %}
+        <p>{{i.name }} is not eligible for enroling the course </p>
+
+    {% endif %}
+
+    {% endfor %}
+
+    
+
+
+
+</body>
+
+</html>
