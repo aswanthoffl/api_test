@@ -73,33 +73,33 @@ def login( username: str , password: str ):
 
 
 
-# @app.post("/login")
-# def login(
-#     username: str = Form(...),
-#     password: str = Form(...)
-# ):
+@app.post("/login")
+def login(
+    username: str = Form(...),
+    password: str = Form(...)
+):
 
-#     cursor.execute(
-#         "SELECT * FROM users WHERE username = ?",
-#         (username,)
-#     )
+    cursor.execute(
+        "SELECT * FROM users WHERE username = ?",
+        (username,)
+    )
 
-#     user = cursor.fetchone()
+    user = cursor.fetchone()
 
-#     if user and pwd_context.verify(password, user[2]):
+    if user and pwd_context.verify(password, user[2]):
 
-#         # Generate JWT token
-#         token = jwt.encode(
-#             {"username": username},
-#             SECRET_KEY,
-#             algorithm=ALGORITHM
-#         )
+        # Generate JWT token
+        token = jwt.encode(
+            {"username": username},
+            SECRET_KEY,
+            algorithm=ALGORITHM
+        )
 
-#         return {
-#             "message": "Login successful",
-#             "username": username,
-#             "access_token": token
-#         }
+        return {
+            "message": "Login successful",
+            "username": username,
+            "access_token": token
+        }
 
-#     return {"message": "Invalid username or password"}
+    return {"message": "Invalid username or password"}
 

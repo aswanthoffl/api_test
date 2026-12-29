@@ -1,12 +1,13 @@
-
 # Import JWT library
 from jose import jwt
+from dotenv import load_dotenv
+import os
 
-# Secret key used to generate and verify JWT tokens
-SECRET_KEY = "mysecretkey123"
+#To load the environmental varialbles
+load_dotenv()
 
-# Algorithm used for JWT token generation
-ALGORITHM = "HS256"
+SECRET_KEY=os.getenv("SECRET_KEY")
+ALGORITHM=os.getenv("ALGORITHM")
 
 
 # --------------------------------
@@ -16,7 +17,9 @@ ALGORITHM = "HS256"
 # Dictionary containing username and password
 # In real applications, passwords must be hashed
 users = {
-    "aswanth": "12345"
+    "aswanth": "12345",
+    "rishana":"56789",
+    "swetha":"34567"
 }
 
 

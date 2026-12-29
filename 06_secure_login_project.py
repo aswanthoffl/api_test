@@ -1,4 +1,3 @@
-```python
 # Import SQLite database module
 import sqlite3
 
